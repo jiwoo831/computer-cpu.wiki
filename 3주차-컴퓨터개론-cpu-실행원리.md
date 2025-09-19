@@ -16,3 +16,4 @@
 ***
 
 1. 실행전 과정
+![cpu 자료](https://github.com/user-attachments/assets/0a0bbb89-3c29-4631-9bed-084706f4b262)
